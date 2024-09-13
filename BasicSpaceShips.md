@@ -2,7 +2,7 @@
 https://matanmaron.itch.io/spaceships
 
 # **Basic Space Ships**
-[![image](https://github.com/matanmaron/BasicSpaceShips/blob/master/Assets/basicspaceships.jpg)](https://youtu.be/zyjp3J4oVTA)
+[![image](https://github.com/matanmaron/BasicSpaceShips/blob/master/Assets/BasicSpaceShips/basicspaceships.jpg)](https://youtu.be/zyjp3J4oVTA)
 
 Basic Space Ships marks the debut game developed by Matan during their Unity school experience. This horizontal space shooting game challenges players to navigate through a barrage of falling meteors while engaging enemy ships with laser fire to attain the highest score.
 
